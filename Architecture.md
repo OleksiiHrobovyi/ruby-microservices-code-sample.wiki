@@ -1,0 +1,20 @@
+Monolith application is divided into several microservices:
+
+* ads - main application that is responsible for publishing ads
+* auth - service that is responsible for users authentication
+* geocoder - service that is responsible for calculating coordinates
+
+### Communication between services implemented through different such as:
+
+* HTTP
+* RPC
+* AMPQ
+
+### Databases:
+
+* Postgres database for User
+* Postgres database for Ads
+
+### General architecture diagram:
+
+![](https://github.com/gotoinc/ruby-microservices-code-sample/raw/main/readme-images/architecture-diagram.png)
